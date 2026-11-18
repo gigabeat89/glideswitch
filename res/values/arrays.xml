@@ -1,0 +1,6 @@
+<resources>
+  <string-array name="key_profiles">
+    <item>@string/profile_caps</item>
+    <item>@string/profile_esc</item>
+  </string-array>
+</resources>

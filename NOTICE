@@ -1,0 +1,15 @@
+Caps Language Lite
+
+Includes modified Android Open Source Project English (US) and Thai keyboard
+character maps, Copyright 2012 and 2010 The Android Open Source Project,
+licensed under the Apache License, Version 2.0.
+
+The Caps profile uses scan code 58 as native CAPS_LOCK. Its modifier
+selects the Thai character layer, while the base layer is English and Shift
+retains the shifted characters for the selected language.
+Ctrl+Space is remapped to an inert FUNCTION modifier to prevent leaving this
+layout through the system keyboard layout shortcut.
+
+The Esc profile maps scan code 1 (Esc) to SCROLL_LOCK for the Thai layer,
+while scan code 58 remains CAPS_LOCK for English uppercase. Caps Lock does
+not change the language in this profile.
