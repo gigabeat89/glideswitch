@@ -2,7 +2,7 @@
 
 <img src="artwork/icon.png" width="80" alt="GlideSwitch icon">
 
-Download: [APK 1.4.9](https://github.com/gigabeat89/huawei-caps-lite/releases/download/v1.4.9/glideswitch.apk) | [Release files](https://github.com/gigabeat89/huawei-caps-lite/releases/tag/v1.4.9)
+Download: [APK 1.4.9](https://github.com/gigabeat89/glideswitch/releases/download/v1.4.9/glideswitch.apk) | [Release files](https://github.com/gigabeat89/glideswitch/releases/tag/v1.4.9)
 
 ใช้ Gboard เดิม ไม่ต้องใช้ ADB, คอมพิวเตอร์, root หรือ Accessibility ในการติดตั้งและใช้งาน ข้อความในแอปใช้ภาษาตามระบบ: ไทยเมื่อ OS เป็นไทย และอังกฤษสำหรับภาษาอื่น
 
