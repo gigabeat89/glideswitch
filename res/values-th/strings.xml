@@ -5,13 +5,10 @@
   <string name="profile_caps">Caps Lite — Caps</string>
   <string name="profile_esc">Caps Lite — Esc</string>
   <string name="profile_note">เลือกปุ่มที่ต้องการด้านบน แล้วกดตั้งค่าคีย์บอร์ดจริงเพื่อยืนยันในระบบ เฉพาะปุ่มที่เลือกเท่านั้นจะใช้สลับภาษา</string>
-  <string name="setup_guide">ตั้งค่าครั้งแรกหรือเปลี่ยนปุ่ม\n1. ต่อคีย์บอร์ดแล้วเปิดการตั้งค่าคีย์บอร์ดจริง\n2. รูปแบบแป้นพิมพ์ → HUAWEI Glide Keyboard → เพิ่ม\n3. เลือกเพียงรูปแบบที่ต้องการ แล้วปิดรูปแบบอื่น\n4. แตะเครื่องหมาย ✓ เพื่อบันทึก\n5. เลือกรูปแบบนั้นแทนอัตโนมัติ แล้วกลับมาทดลองพิมพ์</string>
+  <string name="setup_guide">ตั้งค่าครั้งแรกหรือเปลี่ยนปุ่ม\n1. ต่อคีย์บอร์ดแล้วเปิดการตั้งค่าคีย์บอร์ดจริง\n2. รูปแบบแป้นพิมพ์ → HUAWEI Glide Keyboard → เพิ่ม\n3. เลือกเพียงรูปแบบที่ต้องการ แล้วปิดรูปแบบอื่น\n4. แตะเครื่องหมาย ✓ เพื่อบันทึก\n5. เลือกรูปแบบนั้นแทนอัตโนมัติ แล้วทดลองพิมพ์ในแอปที่ใช้งาน</string>
   <string name="hardware_settings">ตั้งค่าคีย์บอร์ดจริง</string>
   <string name="language_settings">ภาษาและแป้นพิมพ์</string>
   <string name="select_profile_hint">เลือกรูปแบบ %1$s แล้วแตะ ✓ เพื่อบันทึก</string>
-  <string name="usage">กดปุ่มที่เลือกเพื่อสลับภาษา ใช้ Shift พิมพ์ตัวใหญ่\nCtrl+Space ถูกปิดขณะใช้รูปแบบนี้\nเมื่อเลือก Esc จะสลับภาษาด้วย Esc และใช้ Caps Lock เปิด–ปิดตัวพิมพ์ใหญ่ภาษาอังกฤษ\nเมื่อเลือก Caps ปุ่ม Esc ใช้หน้าที่เดิม</string>
-  <string name="test_heading">ช่องทดลองพิมพ์</string>
-  <string name="test_hint">ลองพิมพ์ แล้วกดปุ่มที่เลือกเพื่อสลับไทย–อังกฤษ</string>
   <string name="footer">ใช้ Gboard เดิม ไม่ต้องใช้ ADB หรือ Accessibility และไม่ต้องเปิดแอปค้างไว้</string>
   <string name="keyboard_missing">ยังไม่พบคีย์บอร์ดจริง กรุณาเชื่อมต่อก่อนตั้งค่า</string>
   <string name="keyboard_ready">เชื่อมต่อ: %1$s\nรูปแบบปัจจุบัน: %2$s</string>

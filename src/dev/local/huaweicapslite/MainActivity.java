@@ -35,9 +35,7 @@ public final class MainActivity extends Activity implements InputManager.InputDe
         });body.addView(setup);
         Button languages=new Button(this);languages.setText(R.string.language_settings);
         languages.setOnClickListener(v->languageSettings());body.addView(languages);
-        text(body,R.string.usage,16);state=text(body,0,16);
-        text(body,R.string.test_heading,18);
-        EditText test=new EditText(this);test.setId(4512);test.setHint(R.string.test_hint);test.setMinLines(3);test.setSaveEnabled(false);body.addView(test);
+        state=text(body,0,16);
         text(body,R.string.footer,15);
         ScrollView scroll=new ScrollView(this);scroll.addView(body);setContentView(scroll);
     }

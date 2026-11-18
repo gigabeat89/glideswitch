@@ -5,13 +5,10 @@
   <string name="profile_caps">Caps Lite — Caps</string>
   <string name="profile_esc">Caps Lite — Esc</string>
   <string name="profile_note">Choose a profile above, then confirm it in physical keyboard settings. Only the selected key switches languages.</string>
-  <string name="setup_guide">First setup or changing keys\n1. Connect your keyboard and open physical keyboard settings.\n2. Keyboard layout → HUAWEI Glide Keyboard → Add.\n3. Select only your chosen profile and deselect other layouts.\n4. Tap ✓ to save.\n5. Choose that profile instead of Automatic, then return to test.</string>
+  <string name="setup_guide">First setup or changing keys\n1. Connect your keyboard and open physical keyboard settings.\n2. Keyboard layout → HUAWEI Glide Keyboard → Add.\n3. Select only your chosen profile and deselect other layouts.\n4. Tap ✓ to save.\n5. Choose that profile instead of Automatic, then test typing in another app.</string>
   <string name="hardware_settings">Physical keyboard settings</string>
   <string name="language_settings">Language and keyboard settings</string>
   <string name="select_profile_hint">Select %1$s and tap ✓ to save.</string>
-  <string name="usage">Press your chosen key to switch languages. Use Shift for uppercase.\nCtrl+Space is disabled in this layout.\nIn the Esc profile, Esc switches language and Caps Lock toggles English uppercase. In the Caps profile, Esc keeps its usual action.</string>
-  <string name="test_heading">Typing test</string>
-  <string name="test_hint">Type, then press your chosen key to switch Thai and English.</string>
   <string name="footer">Keep Gboard. No ADB or Accessibility needed. You can close this app after setup.</string>
   <string name="keyboard_missing">No physical keyboard found. Connect it before setup.</string>
   <string name="keyboard_ready">Connected: %1$s\nActive profile: %2$s</string>

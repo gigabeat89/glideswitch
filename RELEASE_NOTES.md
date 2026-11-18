@@ -1,6 +1,8 @@
-# Caps Language Lite 1.4.3
+# Caps Language Lite 1.4.4
 
-Use Gboard with HUAWEI Glide Keyboard and switch Thai/English using one selected key.
+Remove the usage text, typing-test heading and test input from the app screen in both Thai and English.
+
+The keyboard mappings remain the same as 1.4.3:
 
 - **Caps profile:** Caps switches language; Esc keeps its normal action.
 - **Esc profile:** Esc switches language; Caps Lock controls English uppercase independently.
