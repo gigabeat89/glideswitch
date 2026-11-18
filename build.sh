@@ -41,5 +41,5 @@ cp build/unsigned.apk build/with-dex.apk
 if [[ ! -f build/local-signing.p12 ]]; then
   keytool -genkeypair -keystore build/local-signing.p12 -storepass android -keypass android -alias caps-lite -keyalg RSA -keysize 3072 -validity 3650 -dname 'CN=Caps Language Lite Local Build'
 fi
-"$TOOLS/apksigner" sign --ks build/local-signing.p12 --ks-pass pass:android --key-pass pass:android --out build/huawei-caps-lite.apk build/aligned.apk
-"$TOOLS/apksigner" verify --verbose build/huawei-caps-lite.apk
+"$TOOLS/apksigner" sign --ks build/local-signing.p12 --ks-pass pass:android --key-pass pass:android --out build/glideswitch.apk build/aligned.apk
+"$TOOLS/apksigner" verify --verbose build/glideswitch.apk

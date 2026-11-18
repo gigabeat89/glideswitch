@@ -1,18 +1,24 @@
-# Caps Language Lite 1.4.4
+# GlideSwitch 1.4.9
 
-Remove the usage text, typing-test heading and test input from the app screen in both Thai and English.
+GlideSwitch, formerly Caps Language Lite, switches Thai and English on HUAWEI Glide Keyboard while keeping Gboard.
 
-The keyboard mappings remain the same as 1.4.3:
+- Choose **Caps** or **Esc** in Android physical keyboard settings.
+- In Caps mode, **Ctrl + Caps** toggles Caps Lock without switching language.
+- In Esc mode, **Ctrl + Esc** restores the original Esc action without switching language.
+- Use **Fn + Esc** and **Shift + Esc** for backtick/tilde in English and underscore/percent in Thai.
+- Redesigned the app with keyboard status, settings cards and a typing test. Thai or English text follows the OS language.
+- Added a minimal launcher icon and a subtle About link. About contains the app introduction, version, Terms of Service, bundled license/notices and email contact.
 
-- **Caps profile:** Caps switches language; Esc keeps its normal action.
-- **Esc profile:** Esc switches language; Caps Lock controls English uppercase independently.
-- Thai and English app text follows the OS language, with English as the fallback.
-- Includes shortcuts to physical keyboard settings and language/input settings.
-- Ctrl+Space is disabled while using these layouts to keep Huawei's automatic layout from taking over.
-- No ADB, root, Accessibility service, background helper or replacement IME is required.
+## Install or update
 
-After installation, open the app and select exactly one Caps Lite layout in Android's physical keyboard settings. Save with ✓ and choose the layout explicitly instead of Automatic. See README.md for the full guide.
+Download `glideswitch.apk`. Existing Caps Language Lite installations can update in place. Open GlideSwitch, select a GlideSwitch layout in Android physical keyboard settings, save with the checkmark and choose that layout instead of Automatic.
 
-Verified with Gboard on Huawei MRDI-W09 and HUAWEI Glide Keyboard. The user confirmed physical Esc language switching and independent Caps Lock. Other devices have not been verified.
+The app does not require ADB, root, an Accessibility service or a replacement keyboard app. Ctrl+Space remains disabled while these layouts are active to prevent leaving the selected layout.
 
-Assets include the APK, source archive and installation guide. Private signing keys are not distributed.
+## Validation
+
+Verified with Gboard on Huawei MRDI-W09 and HUAWEI Glide Keyboard. Both loaded layouts passed 752 character/modifier checks in total, plus native Ctrl replacement and Ctrl+Space checks. Physical Ctrl+Caps and Ctrl+Esc were confirmed; a captured Ctrl+Esc sequence closed the dialog without changing the language or Caps Lock state.
+
+Checked the main/About navigation, version placement, aligned symbol instructions, local license viewer, contact intent, installed icon and Thai/English/fallback resources. Other device and keyboard models have not been verified.
+
+Assets include the APK, source archive, complete kit, installation guide, icon artwork and SHA256 checksums. Private signing keys are not distributed.

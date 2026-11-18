@@ -1,0 +1,20 @@
+GlideSwitch
+
+Includes modified Android Open Source Project English (US) and Thai keyboard
+character maps, Copyright 2012 and 2010 The Android Open Source Project,
+licensed under the Apache License, Version 2.0.
+
+Both profiles use native SCROLL_LOCK to select the Thai character layer, with
+English on the base layer. Native CAPS_LOCK independently controls English
+uppercase. Shift retains each language's shifted characters.
+
+The Caps profile maps scan code 58 to SCROLL_LOCK and replaces Ctrl+SCROLL_LOCK
+with CAPS_LOCK, allowing Ctrl+Caps to toggle uppercase without changing language.
+The Esc profile maps scan code 1 to SCROLL_LOCK, keeps scan code 58 as CAPS_LOCK,
+and replaces Ctrl+SCROLL_LOCK with ESCAPE. The replacement consumes Ctrl for
+that key event. Stock Escape fallback actions are preserved in both profiles.
+
+Both profiles preserve scan code 41 as GRAVE for the Glide shared key's firmware
+Fn/Shift combinations. Ctrl+Space is remapped to an inert FUNCTION modifier to
+prevent leaving the selected layout through the system keyboard layout shortcut.
+No duration-based key actions are implemented.

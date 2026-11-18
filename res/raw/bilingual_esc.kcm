@@ -1,12 +1,13 @@
 # Derived from Android Open Source Project English US and Thai keyboard maps.
 # Copyright (C) 2012 and 2010 The Android Open Source Project
 # Licensed under the Apache License, Version 2.0. See LICENSE and NOTICE.
-# Modified: Caps or Esc selects Thai; Esc mode preserves native Caps Lock for uppercase.
+# Modified: Scroll Lock selects Thai; Ctrl restores the selected switch key's original action.
 
 type OVERLAY
 
 map key 58 CAPS_LOCK
 map key 1 SCROLL_LOCK
+map key 41 GRAVE
 
 key GRAVE {
     label: '`'
@@ -572,9 +573,16 @@ key SLASH {
     shift+capslock+scrolllock: '\u0e26'
 }
 
+key SCROLL_LOCK {
+    base: none
+    ctrl: replace ESCAPE
+}
+
 key ESCAPE {
     label: '\u21c4'
-    base: none
+    base: fallback BACK
+    alt, meta: fallback HOME
+    ctrl: fallback MENU
 }
 
 key SPACE {

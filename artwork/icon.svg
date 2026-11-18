@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 108 108">
+  <title>GlideSwitch</title>
+  <rect width="108" height="108" rx="24" fill="#2863DA"/>
+  <path d="M38 32H70C75.523 32 80 36.477 80 42V66C80 71.523 75.523 76 70 76H38C32.477 76 28 71.523 28 66V42C28 36.477 32.477 32 38 32Z" fill="none" stroke="#FFF" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M40 47H67M61 41L67 47L61 53M68 61H41M47 55L41 61L47 67" fill="none" stroke="#FFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
