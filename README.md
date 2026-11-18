@@ -4,27 +4,25 @@
 
 Download: [APK 1.4.9](https://github.com/gigabeat89/glideswitch/releases/download/v1.4.9/glideswitch.apk) | [Release files](https://github.com/gigabeat89/glideswitch/releases/tag/v1.4.9)
 
-ใช้ Gboard เดิม ไม่ต้องใช้ ADB, คอมพิวเตอร์, root หรือ Accessibility ในการติดตั้งและใช้งาน ข้อความในแอปใช้ภาษาตามระบบ: ไทยเมื่อ OS เป็นไทย และอังกฤษสำหรับภาษาอื่น
+เปลี่ยนภาษาบน Huawei Glide keyboard ด้วยปุ่ม [~] หรือ [Caps]
 
 ## ติดตั้งและตั้งค่า
 
-1. เปิดไฟล์ `glideswitch.apk` บนแท็บเล็ตแล้วติดตั้ง หาก Android ถาม ให้อนุญาตแหล่งที่เปิดไฟล์ติดตั้งนั้น
+1. Install `glideswitch.apk`
 2. ต่อ HUAWEI Glide Keyboard และเปิด **GlideSwitch**
 3. แตะ **ตั้งค่าคีย์บอร์ดจริง** เพื่อเลือก Caps หรือ Esc ในหน้าตั้งค่าระบบ (Physical keyboard settings)
 4. ใต้หัวข้อ **รูปแบบแป้นพิมพ์** แตะ **HUAWEI Glide Keyboard** แล้วแตะ **เพิ่ม** (Add)
-5. เลือกเพียงหนึ่งรูปแบบจากตารางด้านล่าง และเอาเครื่องหมายออกจากรูปแบบอื่น
-6. แตะ **เครื่องหมาย ✓ มุมขวาบน** เพื่อบันทึก อย่ากดย้อนกลับก่อนบันทึก
+5. เลือกรูปแบบที่ต้องการตามตารางด้านล่าง และเอาเครื่องหมายออกจากรูปแบบอื่น
+6. แตะ **เครื่องหมาย ✓ มุมขวาบน** เพื่อบันทึก
 7. ในหน้าต่างเลือกรูปแบบ ให้เลือกรูปแบบที่ตั้งไว้ แทน **อัตโนมัติ** (Automatic)
-8. กลับมาแอปเพื่อตรวจชื่อรูปแบบปัจจุบัน แล้วลองพิมพ์ในช่องทดลองพิมพ์เพื่อทดสอบการสลับไทย–อังกฤษ
+8. ลองทดสอบการสลับไทย–อังกฤษ
 
 | รูปแบบ | ปุ่มสลับภาษา | ผลต่อปุ่มเดิม |
 |---|---|---|
-| GlideSwitch — Caps | Caps | Ctrl + Caps เปิด/ปิด Caps Lock; Esc ใช้คำสั่งเดิม |
-| GlideSwitch — Esc | Esc | Ctrl + Esc ใช้คำสั่ง Esc; Caps Lock เปิด/ปิดตัวพิมพ์ใหญ่ตามเดิม |
+| GlideSwitch — Caps | Caps | Ctrl + Caps เปิด/ปิด Caps Lock |
+| GlideSwitch — Esc | Esc | Ctrl + Esc ใช้คำสั่ง Esc |
 
-แอปไม่มี dropdown เลือกปุ่ม ให้เลือก Caps หรือ Esc ในหน้าตั้งค่าคีย์บอร์ดของ Android โดยเปิดใช้งานเพียงหนึ่งรูปแบบ ป้ายสถานะในแอปจะแสดงรูปแบบที่ระบบใช้อยู่จริง
-
-ชื่อเมนูอาจต่างกันตามอุปกรณ์ ขั้นตอนอ้างอิง Huawei MRDI-W09 ที่ใช้ทดสอบ
+ทดสอบจาก Huawei Matepad Pro 12.2 2025
 
 ## การใช้งาน
 
@@ -40,31 +38,11 @@ Download: [APK 1.4.9](https://github.com/gigabeat89/glideswitch/releases/downloa
 
 ## สิ่งที่เปลี่ยนใน 1.4.9
 
-- Added a subtle About link; app introduction, version, terms, local license/notice viewer and email contact are on the About page.
-- Contact opens an email app addressed to gigabeat.is@gmail.com; it never sends automatically.
 - Aligned English and Thai Fn/Shift symbol instructions in two rows per language.
-
-- Renamed the app and keyboard layout labels to GlideSwitch.
-- Added a minimal launcher icon and SVG artwork.
-
 - โหมด Caps: Ctrl + Caps เปิด/ปิด Caps Lock โดยไม่สลับภาษา
 - โหมด Esc: Ctrl + Esc เรียกคำสั่ง Esc โดยไม่สลับภาษา
 - เพิ่มคำแนะนำคีย์ลัดสำหรับหน้าที่เดิมในหน้าแอป ทั้งไทยและอังกฤษ
-- คงหน้าใหม่ ช่องทดลองพิมพ์ และวิธีพิมพ์เครื่องหมายด้วย Fn/Shift
 
-## ปุ่ม Esc / ` / ~ บน Glide ที่ทดสอบ
-
-ตรวจรหัสจากคีย์บอร์ดจริงและไฟล์ระบบแล้ว เมื่ออยู่ภาษาอังกฤษ:
-
-- กดปกติ: Esc (scan code 1); ในโหมด Esc ของแอปใช้สลับภาษา และในโหมด Caps เป็นคำสั่ง Esc ตามระบบ
-- Fn + ปุ่มนี้: ส่ง GRAVE (scan code 41) เพื่อพิมพ์ `
-- Shift + ปุ่มนี้: ส่ง GRAVE พร้อม Shift เพื่อพิมพ์ ~
-- Fn + Shift + ปุ่มนี้: ส่ง GRAVE พร้อม Shift เช่นกัน
-- เมื่ออยู่ภาษาไทย ปุ่ม GRAVE ของผังไทยพิมพ์ _ และ Shift พิมพ์ % ตามผังภาษาไทยเดิม
-
-การกด Esc ค้างประมาณ 1.9 วินาทีที่ทดสอบยังส่งรหัส Esc เดิม ไม่เปลี่ยนเป็น GRAVE รุ่น Lite ใช้ไฟล์ layout ที่เลือกพฤติกรรมตามปุ่มและ modifier จึงยังไม่รองรับการแยกกดสั้นสลับภาษา / กดค้างพิมพ์เครื่องหมาย ไม่มีการเพิ่มตัวช่วย Accessibility หรือ ADB สำหรับฟังก์ชันนี้ ใช้ Fn/Shift ตามวิธีเดิมได้
-
-หากอัปเดตจากรุ่นเก่า ต้องเลือกรูปแบบ GlideSwitch ใหม่ตามขั้นตอนด้านบน หากเคยใช้แอป **Huawei Caps Language** รุ่น ADB ให้ปิดบริการ Accessibility และหยุดตัวช่วยของรุ่นนั้นก่อนใช้ Lite
 
 ## คืนค่าคีย์บอร์ดเดิม
 
