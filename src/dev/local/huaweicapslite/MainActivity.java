@@ -2,6 +2,7 @@ package dev.local.huaweicapslite;
 
 import android.app.Activity;
 import android.content.ActivityNotFoundException;
+import android.content.ComponentName;
 import android.content.Intent;
 import android.content.res.ColorStateList;
 import android.graphics.Color;
@@ -27,11 +28,18 @@ public final class MainActivity extends Activity implements InputManager.InputDe
     private static final int BACKGROUND=0xfff3f5f9, BORDER=0xffe0e6ef;
     private static final int[] LABELS={R.string.profile_caps,R.string.profile_esc};
     private TextView state;
+    private TextView feedbackState;
+    private TextView transparencyLabel;
+    private SeekBar transparency;
+    private LinearLayout transparencySection;
+    private Switch popupToggle;
+    private boolean updatingFeedback;
     private View statusDot;
     private InputManager input;
 
     @Override public void onCreate(Bundle saved){
         super.onCreate(saved);
+        FeedbackPreferences.removePreviewStatus(this);
         input=(InputManager)getSystemService(INPUT_SERVICE);
         getWindow().setStatusBarColor(BACKGROUND);
         getWindow().setNavigationBarColor(BACKGROUND);
@@ -76,9 +84,21 @@ public final class MainActivity extends Activity implements InputManager.InputDe
         test.setHint(R.string.test_hint);test.setGravity(Gravity.TOP|Gravity.START);
         test.setInputType(InputType.TYPE_CLASS_TEXT|InputType.TYPE_TEXT_FLAG_MULTI_LINE);
         test.setImeOptions(EditorInfo.IME_FLAG_NO_EXTRACT_UI);
-        test.setPadding(dp(18),dp(16),dp(18),dp(16));test.setMinLines(wide?7:4);
+        test.setPadding(dp(18),dp(16),dp(18),dp(16));test.setMinLines(4);
         StateListDrawable field=new StateListDrawable();field.addState(new int[]{android.R.attr.state_focused},shape(0xfff8faff,12,ACCENT));field.addState(new int[]{},shape(0xfff8faff,12,BORDER));test.setBackground(field);
         LinearLayout.LayoutParams fieldParams=block();fieldParams.topMargin=dp(18);fieldParams.weight=1;typingCard.addView(test,fieldParams);
+        addText(typingCard,R.string.feedback_heading,15,INK,true,20);
+        popupToggle=feedbackSwitch(R.string.popup_toggle);typingCard.addView(popupToggle,block());
+        transparencySection=column();transparencyLabel=addText(transparencySection,0,12,MUTED,false,4);
+        transparency=new SeekBar(this);transparency.setMax(100);transparency.setMinHeight(dp(44));transparencySection.addView(transparency,block());typingCard.addView(transparencySection,block());
+        transparency.setOnSeekBarChangeListener(new SeekBar.OnSeekBarChangeListener(){
+            @Override public void onProgressChanged(SeekBar view,int value,boolean fromUser){transparencyLabel.setText(getString(R.string.popup_transparency,value));if(fromUser)FeedbackPreferences.setTransparency(MainActivity.this,value);}
+            @Override public void onStartTrackingTouch(SeekBar view){}
+            @Override public void onStopTrackingTouch(SeekBar view){}
+        });
+        popupToggle.setOnCheckedChangeListener((view,enabled)->{if(!updatingFeedback){FeedbackPreferences.set(this,FeedbackPreferences.POPUP,enabled);refreshFeedback();}});
+        feedbackState=addText(typingCard,0,12,MUTED,false,8);
+        Button accessibility=feedbackButton(R.string.popup_settings);accessibility.setOnClickListener(v->popupSettings());typingCard.addView(accessibility,block());
         if(wide){
             LinearLayout.LayoutParams left=new LinearLayout.LayoutParams(0,LinearLayout.LayoutParams.MATCH_PARENT,1);
             left.setMarginEnd(dp(20));panels.addView(settingsCard,left);
@@ -112,7 +132,21 @@ public final class MainActivity extends Activity implements InputManager.InputDe
         try{startActivity(new Intent().setClassName("com.android.settings","com.android.settings.LanguageSettings"));}
         catch(ActivityNotFoundException|SecurityException unavailable){settings(Settings.ACTION_INPUT_METHOD_SETTINGS);}
     }
+    private void popupSettings(){
+        Intent intent=new Intent("android.settings.ACCESSIBILITY_DETAILS_SETTINGS").putExtra(Intent.EXTRA_COMPONENT_NAME,new ComponentName(this,LanguagePopupService.class));
+        try{startActivity(intent);}
+        catch(ActivityNotFoundException|SecurityException unavailable){settings(Settings.ACTION_ACCESSIBILITY_SETTINGS);Toast.makeText(this,R.string.popup_settings_hint,Toast.LENGTH_LONG).show();}
+    }
+    private Switch feedbackSwitch(int text){Switch view=new Switch(this);view.setText(text);view.setTextSize(14);view.setTextColor(INK);view.setMinHeight(dp(48));view.setPadding(0,dp(4),dp(10),dp(4));view.setSwitchPadding(dp(8));return view;}
+    private Button feedbackButton(int text){Button view=new Button(this);view.setText(text);view.setTextSize(13);view.setTextColor(ACCENT);view.setAllCaps(false);view.setStateListAnimator(null);view.setMinHeight(dp(44));view.setPadding(dp(10),dp(8),dp(10),dp(8));view.setBackground(new RippleDrawable(ColorStateList.valueOf(0x142863da),shape(Color.TRANSPARENT,10,0),null));return view;}
+    private void refreshFeedback(){
+        updatingFeedback=true;popupToggle.setChecked(FeedbackPreferences.popup(this));updatingFeedback=false;
+        int level=FeedbackPreferences.transparency(this);transparency.setProgress(level);transparencyLabel.setText(getString(R.string.popup_transparency,level));transparencySection.setVisibility(FeedbackPreferences.popup(this)?View.VISIBLE:View.GONE);
+        boolean any=FeedbackPreferences.popup(this),enabled=LanguagePopupService.isEnabled(this);
+        feedbackState.setText(any&&!enabled?R.string.feedback_accessibility_needed:any?R.string.feedback_enabled:R.string.feedback_disabled);
+    }
     private void refresh(){
+        refreshFeedback();
         InputDevice chosen=null;
         for(int id:InputDevice.getDeviceIds()){
             InputDevice device=InputDevice.getDevice(id);

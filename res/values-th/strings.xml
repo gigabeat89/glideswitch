@@ -1,5 +1,15 @@
 <resources>
   <string name="app_name">GlideSwitch</string>
+  <string name="popup_transparency">ความโปร่งใสพื้นหลัง: %1$d%%</string>
+  <string name="popup_service_name">GlideSwitch — การแสดงภาษา</string>
+  <string name="popup_service_description">ใช้เหตุการณ์ปุ่มคีย์บอร์ดจริงเพื่อแสดงป้ายภาษาชั่วคราวเมื่อสลับภาษา ไม่อ่านข้อความบนหน้าจอ ไม่เก็บประวัติการพิมพ์ ไม่ดักปุ่มไว้หรือสลับภาษาแทนคุณ คุณเปิดหรือปิดป้ายได้ใน GlideSwitch การสลับภาษายังทำงานเมื่อปิดบริการนี้</string>
+  <string name="feedback_heading">การแสดงภาษา</string>
+  <string name="popup_toggle">ป้ายภาษา</string>
+  <string name="popup_settings">ตั้งค่าการช่วยการเข้าถึง</string>
+  <string name="popup_settings_hint">เลือก GlideSwitch — การแสดงภาษา เพื่อเปิดหรือปิดบริการ</string>
+  <string name="feedback_disabled">เปิดป้ายภาษาเพื่อแสดงภาษาชั่วคราวเมื่อกดปุ่มสลับภาษา</string>
+  <string name="feedback_accessibility_needed">เปิด GlideSwitch — การแสดงภาษา ในการช่วยการเข้าถึง เพื่อแสดงป้ายภาษาข้ามแอป</string>
+  <string name="feedback_enabled">ป้ายภาษาจะแสดงเมื่อกดปุ่มสลับภาษา</string>
   <string name="about_title">เกี่ยวกับแอป</string>
   <string name="back">กลับ</string>
   <string name="about_intro">สลับไทย–อังกฤษบน HUAWEI Glide Keyboard ด้วย Caps หรือ Esc พร้อมคีย์ลัด Ctrl สำหรับใช้หน้าที่เดิมของปุ่ม</string>
@@ -11,7 +21,7 @@
   <string name="terms_compatibility_title">ความเข้ากันได้และการรับประกัน</string>
   <string name="terms_compatibility_body">แอปให้ใช้งานตามสภาพภายใต้ขอบเขตที่กฎหมายอนุญาต ความเข้ากันได้อาจต่างกันตามอุปกรณ์และแอปที่ใช้พิมพ์ โปรดตรวจสอบการตั้งค่าคีย์บอร์ดหลังตั้งค่า</string>
   <string name="terms_privacy_title">ข้อมูลและการติดต่อ</string>
-  <string name="terms_privacy_body">GlideSwitch ไม่มีระบบเก็บสถิติหรือเชื่อมต่อเซิร์ฟเวอร์เพื่อส่งข้อความที่พิมพ์หรือข้อมูลการใช้งาน ปุ่มติดต่อจะเปิดแอปอีเมล โดยคุณเลือกข้อมูลที่ต้องการส่งและกดยืนยันส่งด้วยตนเอง</string>
+  <string name="terms_privacy_body">GlideSwitch ไม่มีระบบเก็บสถิติหรือเชื่อมต่อเซิร์ฟเวอร์เพื่อส่งข้อความที่พิมพ์หรือข้อมูลการใช้งาน ป้ายภาษาเสริมใช้เหตุการณ์ปุ่มคีย์บอร์ดจริง โดยไม่อ่านข้อความหน้าจอหรือเก็บประวัติการพิมพ์ ปุ่มติดต่อจะเปิดแอปอีเมล โดยคุณเลือกข้อมูลที่ส่งและยืนยันส่งด้วยตนเอง</string>
   <string name="license_button">อ่านใบอนุญาตและข้อความลิขสิทธิ์</string>
   <string name="license_unavailable">ไม่สามารถเปิดใบอนุญาตได้</string>
   <string name="contact_title">ติดต่อผู้พัฒนา</string>

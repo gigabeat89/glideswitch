@@ -1,6 +1,18 @@
 <resources>
   <string name="app_name">GlideSwitch</string>
-  <string name="app_version" translatable="false">v1.4.9</string>
+  <string name="app_version" translatable="false">v1.5.4</string>
+  <string name="popup_transparency">Background transparency: %1$d%%</string>
+  <string name="popup_service_name">GlideSwitch — Language feedback</string>
+  <string name="popup_service_description">Uses hardware key events to show a brief language popup when you switch languages. Does not retrieve screen content, record typing history, consume keys or switch languages. You can turn the popup on or off in GlideSwitch. Keyboard language switching still works when this service is off.</string>
+  <string name="feedback_heading">Language display</string>
+  <string name="popup_toggle">Popup</string>
+  <string name="popup_settings">Accessibility settings</string>
+  <string name="popup_settings_hint">Select GlideSwitch — Language feedback to enable or disable the service.</string>
+  <string name="feedback_disabled">Turn on the popup to briefly show the language when you switch.</string>
+  <string name="feedback_accessibility_needed">Enable GlideSwitch — Language feedback in Accessibility settings to show the popup across apps.</string>
+  <string name="feedback_enabled">The popup will appear when you press your language-switch key.</string>
+  <string name="popup_english" translatable="false">EN · English</string>
+  <string name="popup_thai" translatable="false">TH · ไทย</string>
   <string name="about_title">About</string>
   <string name="back">Back</string>
   <string name="about_intro">Switch Thai and English on HUAWEI Glide Keyboard with Caps or Esc. Ctrl shortcuts let you use the original key actions.</string>
@@ -12,7 +24,7 @@
   <string name="terms_compatibility_title">Compatibility and warranty</string>
   <string name="terms_compatibility_body">The app is provided as is, subject to applicable law. Compatibility can vary by device and typing app. Check your keyboard settings after setup.</string>
   <string name="terms_privacy_title">Data and contact</string>
-  <string name="terms_privacy_body">GlideSwitch has no analytics or server connection for typed text or usage data. Contact opens your email app; you choose what to include and send the message yourself.</string>
+  <string name="terms_privacy_body">GlideSwitch has no analytics or server connection for typed text or usage data. The optional language popup uses hardware key events without retrieving screen content or recording typing history. Contact opens your email app; you choose what to include and send the message yourself.</string>
   <string name="license_button">Read license and notices</string>
   <string name="license_unavailable">Unable to open the license.</string>
   <string name="contact_title">Contact the developer</string>

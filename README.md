@@ -1,8 +1,8 @@
-# GlideSwitch 1.4.9
+# GlideSwitch 1.5.4
 
 <img src="artwork/icon.png" width="80" alt="GlideSwitch icon">
 
-Download: [APK 1.4.9](https://github.com/gigabeat89/glideswitch/releases/download/v1.4.9/glideswitch.apk) | [Release files](https://github.com/gigabeat89/glideswitch/releases/tag/v1.4.9)
+Download: [APK 1.5.4](https://github.com/gigabeat89/glideswitch/releases/download/v1.5.4/glideswitch.apk) | [Release files](https://github.com/gigabeat89/glideswitch/releases/tag/v1.5.4)
 
 เปลี่ยนภาษาบน Huawei Glide keyboard ด้วยปุ่ม [~] หรือ [Caps]
 
@@ -36,6 +36,18 @@ Download: [APK 1.4.9](https://github.com/gigabeat89/glideswitch/releases/downloa
 - ไม่ต้องเปิดแอปค้างไว้หรือเริ่มตัวช่วยหลังรีสตาร์ต แต่ต้องเก็บแอปติดตั้งไว้ เพราะ Android อ่านรูปแบบคีย์บอร์ดจากแอป
 - ปุ่ม **ภาษาและแป้นพิมพ์** เปิดหน้าตั้งค่าภาษาของเครื่อง บน Huawei ที่ทดสอบเปิดหน้ารวมภาษาและแป้นพิมพ์ บนอุปกรณ์ที่ไม่รองรับหน้านี้จะเปิดหน้าตั้งค่าวิธีป้อนข้อมูลแทน
 
+## ป้ายภาษา
+
+เปิดหรือปิด **ป้ายภาษา** ได้ในแอป ป้ายจะแสดงประมาณหนึ่งวินาทีเมื่อกดปุ่มสลับภาษา และปรับความโปร่งใสพื้นหลังได้ 0–100%
+
+หากต้องการใช้ป้ายภาษา ให้แตะ **ตั้งค่าการช่วยการเข้าถึง** → **บริการที่ติดตั้ง** → **GlideSwitch — การแสดงภาษา** แล้วเปิดบริการ จากนั้นกลับมาเปิดป้ายภาษาในแอป ชื่อเมนูอาจต่างกันตามเครื่อง
+
+การสลับภาษายังใช้งานได้เมื่อปิดบริการ ป้ายภาษาไม่อ่านข้อความบนหน้าจอหรือเก็บประวัติการพิมพ์
+
+## สิ่งที่เปลี่ยนใน 1.5.4
+
+- เพิ่มฟังก์ชันป้ายภาษา
+
 ## สิ่งที่เปลี่ยนใน 1.4.9
 
 - Aligned English and Thai Fn/Shift symbol instructions in two rows per language.
@@ -54,11 +66,11 @@ APK ประกาศรูปแบบคีย์บอร์ด Android ส�
 
 Android รองรับสถานะ scrolllock และ capslock แยกกันใน [ไฟล์ Key Character Map](https://source.android.com/docs/core/interaction/input/key-character-map-files)
 
-Ctrl+Space ถูกแมปเป็น FUNCTION ที่ไม่มีตัวอักษรเพื่อหยุดการสลับ physical layout ไม่มี Input Method, Accessibility service, สิทธิ์อินเทอร์เน็ต หรือโปรเซสตัวช่วยในแอป
+Ctrl+Space ถูกแมปเป็น FUNCTION ที่ไม่มีตัวอักษรเพื่อหยุดการสลับ physical layout ไม่มี Input Method, สิทธิ์อินเทอร์เน็ต หรือโปรเซสตัวช่วย ADB ส่วน Accessibility service ใช้เฉพาะป้ายภาษาเสริมตามที่ผู้ใช้เปิด
 
 ใช้ character maps ภาษาอังกฤษและไทยจากไฟล์ระบบของเครื่องที่ทดสอบ พร้อมใบอนุญาต AOSP ในซอร์ส
 
-Validated on the tablet: both layouts passed 752 character/modifier checks in total, native Ctrl replacement and Ctrl+Space checks. The user confirmed Ctrl + Caps and Ctrl + Esc in 1.4.7. A complete Ctrl-down, Esc-down/up, Ctrl-up sequence closed the dialog without changing language or Caps Lock state. Keyboard maps are unchanged in 1.4.9.
+Validated on the tablet: both layouts passed 752 character/modifier checks in total, native Ctrl replacement and Ctrl+Space checks. The user confirmed Ctrl + Caps and Ctrl + Esc in 1.4.7. A complete Ctrl-down, Esc-down/up, Ctrl-up sequence closed the dialog without changing language or Caps Lock state. Keyboard maps in 1.5.4 are unchanged from 1.4.9.
 
 ไฟล์ `glideswitch-source.zip` มี Java, Manifest, resources, KCM, ตัวสร้าง layout และ build script ไม่มีคีย์ลงนามส่วนตัว การสร้างใช้ JDK 21, Android SDK Platform 32 และ Build Tools 36.0.0 โดยกำหนดตำแหน่ง Android SDK ตาม `BUILDING.md` หากสร้างด้วยคีย์ใหม่ จะติดตั้งทับ APK เดิมไม่ได้ ต้องถอนตัวเดิมก่อนและตั้งค่า layout ใหม่
 
