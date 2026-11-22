@@ -1,6 +1,6 @@
 <resources>
   <string name="app_name">GlideSwitch</string>
-  <string name="app_version" translatable="false">v1.5.4</string>
+  <string name="app_version" translatable="false">v1.5.5</string>
   <string name="popup_transparency">Background transparency: %1$d%%</string>
   <string name="popup_service_name">GlideSwitch — Language feedback</string>
   <string name="popup_service_description">Uses hardware key events to show a brief language popup when you switch languages. Does not retrieve screen content, record typing history, consume keys or switch languages. You can turn the popup on or off in GlideSwitch. Keyboard language switching still works when this service is off.</string>
@@ -15,7 +15,7 @@
   <string name="popup_thai" translatable="false">TH · ไทย</string>
   <string name="about_title">About</string>
   <string name="back">Back</string>
-  <string name="about_intro">Switch Thai and English on HUAWEI Glide Keyboard with Caps or Esc. Ctrl shortcuts let you use the original key actions.</string>
+  <string name="about_intro">Switch Thai and English on HUAWEI Glide Keyboard with Caps, Esc, Ctrl + Space, or Alt + Shift. Ctrl shortcuts let you use the original key actions.</string>
   <string name="terms_title">Terms of Service</string>
   <string name="terms_use_title">Using the app</string>
   <string name="terms_use_body">Choose your layout in Android physical keyboard settings. You can return to your previous layout or uninstall the app at any time.</string>
@@ -24,7 +24,19 @@
   <string name="terms_compatibility_title">Compatibility and warranty</string>
   <string name="terms_compatibility_body">The app is provided as is, subject to applicable law. Compatibility can vary by device and typing app. Check your keyboard settings after setup.</string>
   <string name="terms_privacy_title">Data and contact</string>
-  <string name="terms_privacy_body">GlideSwitch has no analytics or server connection for typed text or usage data. The optional language popup uses hardware key events without retrieving screen content or recording typing history. Contact opens your email app; you choose what to include and send the message yourself.</string>
+  <string name="terms_privacy_body">GlideSwitch has no analytics or background server connection for typed text or usage data. Internet access is used only when you tap Check for updates to query the latest GitHub release. The optional language popup uses hardware key events without retrieving screen content or recording typing history. Contact opens your email app; you choose what to include and send the message yourself.</string>
+  <string name="check_updates">Check for updates</string>
+  <string name="update_checking">Checking…</string>
+  <string name="update_available_title">Update available</string>
+  <string name="update_available_body">Current version: %1$s\nLatest release: %2$s</string>
+  <string name="update_up_to_date_title">Up to date</string>
+  <string name="update_up_to_date_body">You are using GlideSwitch %1$s.\nLatest GitHub release: %2$s</string>
+  <string name="update_failed_title">Unable to check for updates</string>
+  <string name="update_failed_body">Could not reach GitHub releases. Check your internet connection or open the release page directly.</string>
+  <string name="update_download">Download APK</string>
+  <string name="update_release_page">Release page</string>
+  <string name="update_later">Later</string>
+  <string name="browser_unavailable">No browser app is available to open this link.</string>
   <string name="license_button">Read license and notices</string>
   <string name="license_unavailable">Unable to open the license.</string>
   <string name="contact_title">Contact the developer</string>
@@ -35,20 +47,22 @@
   <string name="mail_unavailable">No email app is available. You can copy this address:\n%1$s</string>
   <string name="copy_email">Copy email address</string>
   <string name="email_copied">Email address copied</string>
-  <string name="subtitle">Switch Thai and English with Caps or Esc.</string>
+  <string name="subtitle">Switch Thai and English with Caps, Esc, Ctrl + Space, or Alt + Shift.</string>
   <string name="profile_caps">GlideSwitch — Caps</string>
   <string name="profile_esc">GlideSwitch — Esc</string>
+  <string name="profile_ctrl_space">GlideSwitch — Ctrl + Space</string>
+  <string name="profile_alt_shift">GlideSwitch — Alt + Shift</string>
   <string name="status_heading">KEYBOARD STATUS</string>
   <string name="settings_heading">Keyboard settings</string>
-  <string name="profile_note">Choose Caps or Esc in physical keyboard settings. Enable only the layout you want to use.</string>
+  <string name="profile_note">Choose Caps, Esc, Ctrl + Space, or Alt + Shift in physical keyboard settings. Enable only the layout you want to use.</string>
   <string name="setup_heading">HOW TO CHOOSE YOUR KEY</string>
   <string name="original_heading">USE THE ORIGINAL KEY ACTIONS</string>
-  <string name="original_shortcuts">Caps mode: Ctrl + Caps toggles Caps Lock.\nEsc mode: Ctrl + Esc sends Esc.</string>
+  <string name="original_shortcuts">Caps mode: Ctrl + Caps toggles Caps Lock.\nEsc mode: Ctrl + Esc sends Esc.\nCtrl + Space / Alt + Shift: Caps and Esc keep their normal actions.</string>
   <string name="symbol_english_label">English:</string>
   <string name="symbol_thai_label">Thai:</string>
   <string name="symbol_english_keys" translatable="false" formatted="false">Fn + Esc = `\nShift + Esc = ~</string>
   <string name="symbol_thai_keys" translatable="false" formatted="false">Fn + Esc = _\nShift + Esc = %</string>
-  <string name="setup_guide">1. HUAWEI Glide Keyboard → Add\n2. Select GlideSwitch — Caps or GlideSwitch — Esc, then tap ✓ to save.\n3. Select that layout instead of Automatic.</string>
+  <string name="setup_guide">1. HUAWEI Glide Keyboard → Add\n2. Select GlideSwitch — Caps, Esc, Ctrl + Space, or Alt + Shift, then tap ✓ to save.\n3. Select that layout instead of Automatic.</string>
   <string name="hardware_settings">Physical keyboard settings</string>
   <string name="language_settings">Language and keyboard settings</string>
   <string name="test_heading">Try your keyboard</string>

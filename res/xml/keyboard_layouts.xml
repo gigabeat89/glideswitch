@@ -1,4 +1,6 @@
 <keyboard-layouts xmlns:android="http://schemas.android.com/apk/res/android">
   <keyboard-layout android:name="bilingual_caps" android:label="@string/profile_caps" android:keyboardLayout="@raw/bilingual"/>
   <keyboard-layout android:name="bilingual_esc" android:label="@string/profile_esc" android:keyboardLayout="@raw/bilingual_esc"/>
+  <keyboard-layout android:name="bilingual_ctrl_space" android:label="@string/profile_ctrl_space" android:keyboardLayout="@raw/bilingual_ctrl_space"/>
+  <keyboard-layout android:name="bilingual_alt_shift" android:label="@string/profile_alt_shift" android:keyboardLayout="@raw/bilingual_alt_shift"/>
 </keyboard-layouts>

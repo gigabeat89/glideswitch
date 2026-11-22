@@ -38,7 +38,8 @@ public final class AboutActivity extends Activity {
         ImageView icon=new ImageView(this);icon.setImageResource(R.mipmap.app_icon);icon.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO);
         LinearLayout.LayoutParams iconParams=new LinearLayout.LayoutParams(dp(60),dp(60));iconParams.setMarginEnd(dp(16));identity.addView(icon,iconParams);
         LinearLayout names=column();add(names,R.string.app_name,27,INK,true,0);add(names,R.string.app_version,14,MUTED,false,4);identity.addView(names,new LinearLayout.LayoutParams(0,LinearLayout.LayoutParams.WRAP_CONTENT,1));
-        intro.addView(identity);add(intro,R.string.about_intro,15,MUTED,false,18);place(body,intro,12);
+        intro.addView(identity);add(intro,R.string.about_intro,15,MUTED,false,18);
+        Button checkUpdate=button(R.string.check_updates,false);checkUpdate.setTextColor(ACCENT);checkUpdate.setOnClickListener(v->UpdateChecker.check(this,checkUpdate));place(intro,checkUpdate,12);place(body,intro,12);
 
         LinearLayout terms=card();add(terms,R.string.terms_title,21,INK,true,0);
         section(terms,R.string.terms_use_title,R.string.terms_use_body);

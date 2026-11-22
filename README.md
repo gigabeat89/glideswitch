@@ -1,16 +1,16 @@
-# GlideSwitch 1.5.4
+# GlideSwitch 1.5.5
 
 <img src="artwork/icon.png" width="80" alt="GlideSwitch icon">
 
-Download: [APK 1.5.4](https://github.com/gigabeat89/glideswitch/releases/download/v1.5.4/glideswitch.apk) | [Release files](https://github.com/gigabeat89/glideswitch/releases/tag/v1.5.4)
+Download: [APK 1.5.5](https://github.com/gigabeat89/glideswitch/releases/download/v1.5.5/glideswitch.apk) | [Release files](https://github.com/gigabeat89/glideswitch/releases/tag/v1.5.5)
 
-เปลี่ยนภาษาบน Huawei Glide keyboard ด้วยปุ่ม [~] หรือ [Caps]
+เปลี่ยนภาษาบน Huawei Glide keyboard ด้วยปุ่ม [Caps], [Esc], [Ctrl + Space] หรือ [Alt + Shift]
 
 ## ติดตั้งและตั้งค่า
 
 1. Install `glideswitch.apk`
 2. ต่อ HUAWEI Glide Keyboard และเปิด **GlideSwitch**
-3. แตะ **ตั้งค่าคีย์บอร์ดจริง** เพื่อเลือก Caps หรือ Esc ในหน้าตั้งค่าระบบ (Physical keyboard settings)
+3. แตะ **ตั้งค่าคีย์บอร์ดจริง** เพื่อเลือกรูปแบบในหน้าตั้งค่าระบบ (Physical keyboard settings)
 4. ใต้หัวข้อ **รูปแบบแป้นพิมพ์** แตะ **HUAWEI Glide Keyboard** แล้วแตะ **เพิ่ม** (Add)
 5. เลือกรูปแบบที่ต้องการตามตารางด้านล่าง และเอาเครื่องหมายออกจากรูปแบบอื่น
 6. แตะ **เครื่องหมาย ✓ มุมขวาบน** เพื่อบันทึก
@@ -21,6 +21,8 @@ Download: [APK 1.5.4](https://github.com/gigabeat89/glideswitch/releases/downloa
 |---|---|---|
 | GlideSwitch — Caps | Caps | Ctrl + Caps เปิด/ปิด Caps Lock |
 | GlideSwitch — Esc | Esc | Ctrl + Esc ใช้คำสั่ง Esc |
+| GlideSwitch — Ctrl + Space | Ctrl + Space | Caps และ Esc ทำงานตามปกติ |
+| GlideSwitch — Alt + Shift | Alt + Shift / Shift + Alt | Caps และ Esc ทำงานตามปกติ |
 
 ทดสอบจาก Huawei Matepad Pro 12.2 2025
 
@@ -44,6 +46,11 @@ Download: [APK 1.5.4](https://github.com/gigabeat89/glideswitch/releases/downloa
 
 การสลับภาษายังใช้งานได้เมื่อปิดบริการ ป้ายภาษาไม่อ่านข้อความบนหน้าจอหรือเก็บประวัติการพิมพ์
 
+## สิ่งที่เปลี่ยนใน 1.5.5
+
+- เพิ่มรูปแบบ `GlideSwitch — Ctrl + Space` และ `GlideSwitch — Alt + Shift`
+- เพิ่มปุ่มตรวจสอบอัปเดตจาก GitHub Release ล่าสุด (ทำงานเฉพาะเมื่อผู้ใช้กด)
+
 ## สิ่งที่เปลี่ยนใน 1.5.4
 
 - เพิ่มฟังก์ชันป้ายภาษา
@@ -66,7 +73,7 @@ APK ประกาศรูปแบบคีย์บอร์ด Android ส�
 
 Android รองรับสถานะ scrolllock และ capslock แยกกันใน [ไฟล์ Key Character Map](https://source.android.com/docs/core/interaction/input/key-character-map-files)
 
-Ctrl+Space ถูกแมปเป็น FUNCTION ที่ไม่มีตัวอักษรเพื่อหยุดการสลับ physical layout ไม่มี Input Method, สิทธิ์อินเทอร์เน็ต หรือโปรเซสตัวช่วย ADB ส่วน Accessibility service ใช้เฉพาะป้ายภาษาเสริมตามที่ผู้ใช้เปิด
+Ctrl+Space ถูกแมปเป็น FUNCTION ที่ไม่มีตัวอักษรเพื่อหยุดการสลับ physical layout (ยกเว้นโปรไฟล์ Ctrl + Space ที่ใช้สลับภาษา) ไม่มี Input Method หรือโปรเซสตัวช่วย ADB สิทธิ์ `INTERNET` ใช้เฉพาะเมื่อผู้ใช้กดตรวจสอบอัปเดตจาก GitHub Release ล่าสุด ส่วน Accessibility service ใช้เฉพาะป้ายภาษาเสริมตามที่ผู้ใช้เปิด
 
 ใช้ character maps ภาษาอังกฤษและไทยจากไฟล์ระบบของเครื่องที่ทดสอบ พร้อมใบอนุญาต AOSP ในซอร์ส
 

@@ -26,7 +26,7 @@ import android.widget.*;
 public final class MainActivity extends Activity implements InputManager.InputDeviceListener {
     private static final int INK=0xff202b3d, MUTED=0xff637087, ACCENT=0xff2863da;
     private static final int BACKGROUND=0xfff3f5f9, BORDER=0xffe0e6ef;
-    private static final int[] LABELS={R.string.profile_caps,R.string.profile_esc};
+    private static final int[] LABELS={R.string.profile_caps,R.string.profile_esc,R.string.profile_ctrl_space,R.string.profile_alt_shift};
     private TextView state;
     private TextView feedbackState;
     private TextView transparencyLabel;
@@ -108,10 +108,9 @@ public final class MainActivity extends Activity implements InputManager.InputDe
         }
         LinearLayout.LayoutParams panelsParams=block();panelsParams.topMargin=dp(20);body.addView(panels,panelsParams);
         LinearLayout footer=new LinearLayout(this);footer.setGravity(Gravity.END);
-        Button about=new Button(this);about.setText(R.string.about_title);about.setTextSize(13);about.setTextColor(MUTED);about.setAllCaps(false);
-        about.setStateListAnimator(null);about.setMinWidth(0);about.setMinHeight(dp(48));about.setPadding(dp(12),dp(8),dp(12),dp(8));
-        about.setBackground(new RippleDrawable(ColorStateList.valueOf(0x142863da),shape(Color.TRANSPARENT,10,0),null));
-        about.setOnClickListener(v->startActivity(new Intent(this,AboutActivity.class)));footer.addView(about);
+        Button checkUpdate=footerButton(R.string.check_updates);checkUpdate.setOnClickListener(v->UpdateChecker.check(this,checkUpdate));footer.addView(checkUpdate);
+        Button about=footerButton(R.string.about_title);about.setOnClickListener(v->startActivity(new Intent(this,AboutActivity.class)));
+        LinearLayout.LayoutParams aboutParams=new LinearLayout.LayoutParams(LinearLayout.LayoutParams.WRAP_CONTENT,LinearLayout.LayoutParams.WRAP_CONTENT);aboutParams.setMarginStart(dp(6));footer.addView(about,aboutParams);
         LinearLayout.LayoutParams footerParams=block();footerParams.topMargin=dp(12);body.addView(footer,footerParams);
         body.setFocusableInTouchMode(true);body.requestFocus();
     }
@@ -139,6 +138,7 @@ public final class MainActivity extends Activity implements InputManager.InputDe
     }
     private Switch feedbackSwitch(int text){Switch view=new Switch(this);view.setText(text);view.setTextSize(14);view.setTextColor(INK);view.setMinHeight(dp(48));view.setPadding(0,dp(4),dp(10),dp(4));view.setSwitchPadding(dp(8));return view;}
     private Button feedbackButton(int text){Button view=new Button(this);view.setText(text);view.setTextSize(13);view.setTextColor(ACCENT);view.setAllCaps(false);view.setStateListAnimator(null);view.setMinHeight(dp(44));view.setPadding(dp(10),dp(8),dp(10),dp(8));view.setBackground(new RippleDrawable(ColorStateList.valueOf(0x142863da),shape(Color.TRANSPARENT,10,0),null));return view;}
+    private Button footerButton(int text){Button view=new Button(this);view.setText(text);view.setTextSize(13);view.setTextColor(MUTED);view.setAllCaps(false);view.setStateListAnimator(null);view.setMinWidth(0);view.setMinHeight(dp(48));view.setPadding(dp(12),dp(8),dp(12),dp(8));view.setBackground(new RippleDrawable(ColorStateList.valueOf(0x142863da),shape(Color.TRANSPARENT,10,0),null));return view;}
     private void refreshFeedback(){
         updatingFeedback=true;popupToggle.setChecked(FeedbackPreferences.popup(this));updatingFeedback=false;
         int level=FeedbackPreferences.transparency(this);transparency.setProgress(level);transparencyLabel.setText(getString(R.string.popup_transparency,level));transparencySection.setVisibility(FeedbackPreferences.popup(this)?View.VISIBLE:View.GONE);
@@ -158,7 +158,8 @@ public final class MainActivity extends Activity implements InputManager.InputDe
         statusDot.setBackground(shape(0xffd39935,6,0));
         if(chosen==null){state.setText(R.string.keyboard_missing);return;}
         KeyCharacterMap map=chosen.getKeyCharacterMap();
-        int profile=map.getDisplayLabel(KeyEvent.KEYCODE_ESCAPE)=='⇄'?1:0;
+        char marker=map.getDisplayLabel(KeyEvent.KEYCODE_ESCAPE);
+        int profile=marker=='⇄'?1:marker=='⇅'?2:marker=='⇆'?3:0;
         int languageMeta=KeyEvent.META_SCROLL_LOCK_ON;
         if(map.get(KeyEvent.KEYCODE_A,0)!='a'||map.get(KeyEvent.KEYCODE_A,languageMeta)!='ฟ'){
             state.setText(getString(R.string.keyboard_not_ready,chosen.getName()));return;
