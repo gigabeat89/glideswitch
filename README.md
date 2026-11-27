@@ -1,8 +1,8 @@
-# GlideSwitch 1.5.5
+# GlideSwitch 1.5.6
 
 <img src="artwork/icon.png" width="80" alt="GlideSwitch icon">
 
-Download: [APK 1.5.5](https://github.com/gigabeat89/glideswitch/releases/download/v1.5.5/glideswitch.apk) | [Release files](https://github.com/gigabeat89/glideswitch/releases/tag/v1.5.5)
+Download: [APK 1.5.6](https://github.com/gigabeat89/glideswitch/releases/download/v1.5.6/glideswitch.apk) | [Release files](https://github.com/gigabeat89/glideswitch/releases/tag/v1.5.6)
 
 เปลี่ยนภาษาบน Huawei Glide keyboard ด้วยปุ่ม [Caps], [Esc], [Ctrl + Space] หรือ [Alt + Shift]
 
@@ -45,6 +45,10 @@ Download: [APK 1.5.5](https://github.com/gigabeat89/glideswitch/releases/downloa
 หากต้องการใช้ป้ายภาษา ให้แตะ **ตั้งค่าการช่วยการเข้าถึง** → **บริการที่ติดตั้ง** → **GlideSwitch — การแสดงภาษา** แล้วเปิดบริการ จากนั้นกลับมาเปิดป้ายภาษาในแอป ชื่อเมนูอาจต่างกันตามเครื่อง
 
 การสลับภาษายังใช้งานได้เมื่อปิดบริการ ป้ายภาษาไม่อ่านข้อความบนหน้าจอหรือเก็บประวัติการพิมพ์
+
+## สิ่งที่เปลี่ยนใน 1.5.6
+
+- แก้ปัญหาบน WPS Office PC (Huawei PC Engine / `com.huawei.hsl`) ที่กด Caps เพื่อสลับภาษาแล้วกลายเป็นตัวพิมพ์ใหญ่ และช่วยให้พิมพ์ภาษาไทยได้ถูกต้องเมื่อเปิดบริการการช่วยการเข้าถึงของ GlideSwitch
 
 ## สิ่งที่เปลี่ยนใน 1.5.5
 

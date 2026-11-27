@@ -2,7 +2,7 @@
   <string name="app_name">GlideSwitch</string>
   <string name="popup_transparency">ความโปร่งใสพื้นหลัง: %1$d%%</string>
   <string name="popup_service_name">GlideSwitch — การแสดงภาษา</string>
-  <string name="popup_service_description">ใช้เหตุการณ์ปุ่มคีย์บอร์ดจริงเพื่อแสดงป้ายภาษาชั่วคราวเมื่อสลับภาษา ไม่อ่านข้อความบนหน้าจอ ไม่เก็บประวัติการพิมพ์ ไม่ดักปุ่มไว้หรือสลับภาษาแทนคุณ คุณเปิดหรือปิดป้ายได้ใน GlideSwitch การสลับภาษายังทำงานเมื่อปิดบริการนี้</string>
+  <string name="popup_service_description">ใช้เหตุการณ์ปุ่มคีย์บอร์ดจริงเพื่อแสดงป้ายภาษาชั่วคราวเมื่อสลับภาษา และช่วยให้การสลับภาษาและพิมพ์ภาษาไทยทำงานในแอป Huawei PC Engine (เช่น WPS Office PC) ได้อย่างถูกต้อง ไม่อ่านข้อความบนหน้าจอและไม่เก็บประวัติการพิมพ์</string>
   <string name="feedback_heading">การแสดงภาษา</string>
   <string name="popup_toggle">ป้ายภาษา</string>
   <string name="popup_settings">ตั้งค่าการช่วยการเข้าถึง</string>

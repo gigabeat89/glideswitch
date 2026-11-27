@@ -12,7 +12,7 @@ final class FeedbackPreferences {
     static void setTransparency(Context context,int value){get(context).edit().putInt(TRANSPARENCY,Math.max(0,Math.min(100,value))).apply();}
     static void set(Context context,String key,boolean enabled){get(context).edit().putBoolean(key,enabled).apply();}
     static void removePreviewStatus(Context context){
-        get(context).edit().remove("language_status_icon").remove("status_offset").apply();
+        get(context).edit().remove("language_status_icon").remove("status_offset").remove("status_position").apply();
         ((NotificationManager)context.getSystemService(Context.NOTIFICATION_SERVICE)).cancel(1500);
     }
 }

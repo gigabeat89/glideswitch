@@ -1,9 +1,9 @@
 <resources>
   <string name="app_name">GlideSwitch</string>
-  <string name="app_version" translatable="false">v1.5.5</string>
+  <string name="app_version" translatable="false">v1.5.6</string>
   <string name="popup_transparency">Background transparency: %1$d%%</string>
   <string name="popup_service_name">GlideSwitch — Language feedback</string>
-  <string name="popup_service_description">Uses hardware key events to show a brief language popup when you switch languages. Does not retrieve screen content, record typing history, consume keys or switch languages. You can turn the popup on or off in GlideSwitch. Keyboard language switching still works when this service is off.</string>
+  <string name="popup_service_description">Uses hardware key events to show a brief language popup when you switch languages and to deliver Thai characters cleanly to Huawei PC Engine apps (such as WPS Office PC). Does not read screen text or record typing history.</string>
   <string name="feedback_heading">Language display</string>
   <string name="popup_toggle">Popup</string>
   <string name="popup_settings">Accessibility settings</string>
